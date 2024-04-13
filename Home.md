@@ -13,7 +13,7 @@ Sustainability of results is foreseen to extend far beyond the project's complet
 
 The original version of LvS can be found at https://web.archive.org/web/20220331052709/http://levis.cti.gr/ - If you have issues with the latest version you can download the version found there.
 
-![](https://web.archive.org/web/20220331052709/http://levis.cti.gr/ images/stories/lvs_screenshot_swsto.jpg)
+![](https://web.archive.org/web/20220331052709/http://levis.cti.gr/images/stories/lvs_screenshot_swsto.jpg)
 
 *Troubleshooting*
 
